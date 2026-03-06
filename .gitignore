@@ -1,0 +1,9 @@
+/dist/
+/build/
+*.spec
+*.exe
+*.pkg
+/venv-pack/
+/venv-app/
+__pycache__/
+*.pyc
